@@ -30,17 +30,77 @@ format:
 
 \vspace{-1cm}
 
-La population étudiante fait aujourd'hui l’objet d’une attention croissante en santé publique. Les études supérieures représentent une période de transition vers l’âge adulte, marquée par l’acquisition d’autonomie, de nouvelles exigences académiques et sociales, et des changements importants dans les habitudes de vie. Ces facteurs exposent les étudiants à divers défis, notamment la pression scolaire et les difficultés financières, ce qui les rend particulièrement vulnérables à la dépression [@Zhang2025] 
+La population étudiante fait aujourd'hui l’objet d’une attention croissante en santé publique. Les études supérieures représentent une période de transition vers l’âge adulte, marquée par l’acquisition d’autonomie, de nouvelles exigences académiques et sociales, et des changements importants dans les habitudes de vie. Ces facteurs exposent les étudiants à divers défis, notamment la pression scolaire et les difficultés financières, ce qui les rend particulièrement vulnérables à la dépression [@Zhang2025]. 
 
 Dans ce contexte, de nombreux étudiants voient apparaître ou s'aggraver des problèmes de santé mentale et des usages de substance [@Pedrelli2014]. Une augmentation des cas de dépression, d’anxiété et de comportements suicidaires a été observée chez les étudiants américains [@Liu2018]. Une méta-analyse menée par @Shim2022 regroupant plus de 100 000 étudiants à travers le monde estime la prévalence des symptômes dépressifs à 33,6 % et celle des symptômes anxieux à 39,0 %. Ces chiffres témoignent de l’ampleur des difficultés psychologiques rencontrées dans cette population. Par ailleurs, un manque de sommeil et une somnolence diurne excessive sont fréquemment rapportés, deux facteurs associés à une baisse de performance académique, à une humeur dépressive et à une augmentation des comportements à risque [@Drazdowski2019]. Ces vulnérabilités peuvent favoriser l'apparition de comportements problématiques, notamment la consommation de substances.
 
-La consommation de produits psychoactifs, notamment le cannabis et l’alcool, représente un enjeu majeur de santé publique chez les étudiants. Plusieurs travaux montrent que le cannabis est largement consommé dans la population adulte [@DeVylder2020], et la France figure parmis les pays d'Europe occidentale où les taux d'usage sont les plus élevés, selon @Fond2020. Ils rapportent également qu’environ 14,9% des étudiants en médecine en consomment. Pourtant, l’usage de cannabis chez les étudiants peut entraîner des comportements problématiques, des difficultés personnelles et une baisse des performances académiques [@Tabet2020]. Malgré ces risques, la consommation reste fréquente. 
+La consommation de produits psychoactifs, notamment le cannabis et l’alcool, représente un enjeu majeur de santé publique chez les étudiants. Plusieurs travaux montrent que le cannabis est largement consommé dans la population adulte [@DeVylder2020], et la France figure parmi les pays d'Europe occidentale où les taux d'usage sont les plus élevés, selon @Fond2020. Pourtant, l’usage de cannabis chez les étudiants peut entraîner des comportements problématiques, des difficultés personnelles et une baisse des performances académiques [@Tabet2020]. Malgré ces risques, la consommation reste fréquente. 
 
 Concernant la consommation d'alcool, @Balaye2022, indiquent qu’au cours des 12 derniers mois, 28,4% des étudiants français ont consommé du cannabis, et 54,6% présentent des épisodes de *binge drinking*. Aux États-Unis, environ 65 % des étudiants consomment de l'alcool chaque mois [@Johnston2012; @SAMHSA2011]. Ses conséquences incluent un absentéisme scolaire, des troubles cognitifs, des accidents et la mort [@White2013].
 
 Alors même qu'ils rencontrent de nombreuses difficultés psychologiques, les étudiants ont encore peu recours aux soins [@Veron2022]. Une meilleure connaissance des troubles favorise la demande d’aide, mais révèle également l'existence de barrières structurelles limitant l’accès aux services de santé mentale. 
 
 Malgré une littérature abondante sur la santé mentale et sur l’usage des substances chez les étudiants, rares sont les études qui analysent conjointement ces dimensions au sein d'une même cohorte étudiante récente. C’est dans ce cadre que l’Observatoire de la Vie Étudiante a mené une enquête permettant de recueillir des données sur la consommation de cannabis et d’alcool, ainsi que sur les symptômes anxieux et dépressifs, la détresse psychologique et le recours aux soins chez les étudiants. Cette étude vise ainsi à décrire les consommations de cannabis et d'alcool, à identifier la proportion d'étudiants présentant un usage à risque, et à explorer de potentielles associations entre consommation, recours aux soins et santé mentale.
+
+\newpage
+
+## Méthodologie
+
+### Données et source
+
+Cette étude repose sur l’exploitation secondaire des données issues de l’enquête Conditions de Vie des Étudiants (CdV) 2023, conduite par l’Observatoire de la Vie Étudiante (OVE). L’enquête CdV est une enquête nationale répétée visant à documenter les conditions de vie, la santé mentale, les comportements de santé et le recours aux soins des étudiants inscrits dans l’enseignement supérieur en France.
+
+L’édition 2023 de l’enquête a été administrée auprès d’étudiants inscrits dans différents types d’établissements de l’enseignement supérieur (universités, écoles, classes préparatoires, etc.) au cours de l’année universitaire 2022-2023. La collecte des données a été réalisée à l’aide d’un questionnaire auto-administré, diffusé principalement en ligne.
+
+Les données utilisées dans ce travail ont été mises à disposition dans un cadre pédagogique et scientifique. Afin de garantir la confidentialité des répondants et d’empêcher toute identification individuelle, certaines analyses ont été réalisées à partir d’un jeu de données synthétiques. Ces données synthétiques reproduisent la structure, les distributions et les relations statistiques observées dans les données originales de l’OVE, sans contenir d’informations directement identifiables.
+
+### Population étudiée
+
+La population étudiée est constituée d’étudiants inscrits dans l’enseignement supérieur en France au cours de l’année universitaire 2022-2023. L’échantillon initial de l’enquête CdV 2023 comprend plusieurs milliers d’étudiants recrutés selon un plan d’échantillonnage national.
+
+Après prise en compte des données exploitables et de la disponibilité des coefficients de pondération, l’échantillon analytique comprend environ 5 670 étudiants. Les participants pour lesquels les informations nécessaires aux analyses, notamment les données de pondération, étaient manquantes ont été exclus.
+
+### Pondération des données
+
+Les analyses statistiques intègrent des coefficients de pondération fournis par l’OVE afin d’assurer la représentativité de l’échantillon par rapport à la population étudiante nationale. La pondération permet de corriger les biais liés au plan de sondage et aux non-réponses.
+
+Les poids tiennent compte de plusieurs variables sociodémographiques, notamment le sexe, l’âge, le niveau d’études et le type d’établissement fréquenté. Toutes les estimations descriptives présentées dans cette étude sont pondérées, sauf indication contraire.
+
+### Procédure de collecte des données
+
+La collecte des données repose sur un questionnaire structuré couvrant plusieurs dimensions des conditions de vie étudiante. Le questionnaire comprend des items relatifs à la santé mentale, à la consommation de substances psychoactives, aux conditions matérielles, au parcours académique et au recours aux soins.
+
+Les questionnaires utilisés dans l’enquête CdV 2023 et dans l’enquête BSE (Bien-Être et Santé des Étudiants) sont standardisés et ont été élaborés par l’OVE à partir d’outils validés dans la littérature scientifique ainsi que de questions spécifiques aux problématiques étudiantes.
+
+### Mesures
+
+#### Santé mentale
+
+La santé mentale est évaluée à l’aide du Mental Health Inventory (MHI-5), un instrument standardisé mesurant la détresse psychologique au cours des dernières semaines. Le score MHI-5 est calculé à partir de cinq items évaluant l’humeur dépressive, l’anxiété, le bien-être émotionnel et le contrôle émotionnel.
+
+À partir du score MHI-5, deux indicateurs sont utilisés : un indicateur de détresse psychologique, correspondant à un score inférieur au seuil défini dans la littérature ; un indicateur de détresse psychologique clinique, correspondant à un seuil plus sévère suggérant un risque clinique accru.
+
+#### Consommation de substances
+
+La consommation de cannabis est mesurée à partir de questions portant sur l’usage au cours des 12 derniers mois. Les réponses permettent d’identifier les étudiants déclarant une consommation de cannabis et, le cas échéant, d’évaluer la fréquence d’usage.
+
+La consommation d’alcool est évaluée à l’aide de questions portant sur la fréquence de consommation et les épisodes de binge drinking au cours des 12 derniers mois. Le binge drinking est défini comme la consommation d’une quantité importante d’alcool lors d’une même occasion, selon les seuils habituellement retenus dans la littérature.
+
+#### Recours aux soins
+
+Le recours aux soins en santé mentale est évalué à partir de questions portant sur la consultation de professionnels de santé (médecin, psychologue, psychiatre ou autre professionnel) pour des difficultés psychologiques ou émotionnelles au cours des 12 derniers mois.
+
+#### Variables sociodémographiques
+
+Les variables sociodémographiques prises en compte incluent notamment le sexe, l’âge, le niveau d’études et le type d’établissement fréquenté. Ces variables sont utilisées à des fins descriptives et pour l’application des coefficients de pondération.
+
+### Traitement et analyse des données
+
+Les analyses ont été réalisées à l’aide du logiciel R. Les données ont été nettoyées et préparées avant analyse, incluant la gestion des valeurs manquantes et l’application des pondérations.
+
+Les analyses descriptives portent principalement sur l’estimation des proportions d’étudiants présentant une détresse psychologique, une consommation de substances et un recours aux soins, ainsi que sur la description de ces indicateurs selon certaines caractéristiques sociodémographiques.
+
+Les résultats sont présentés sous forme de tableaux de fréquences et de pourcentages pondérés.
 
 \newpage
 
