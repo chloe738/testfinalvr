@@ -20,6 +20,7 @@ format:
   - \usepackage{titling}
   - \pretitle{\begin{center}\rmfamily\LARGE} # Pré-titre centré
   - \posttitle{\end{center}}
+  - \setlength{\parskip}{0pt}
   - \setmainfont{Times New Roman} # Police principale
   - \usepackage{pdflscape}
   - \usepackage{ragged2e}
@@ -28,7 +29,13 @@ format:
   - \setkomafont{subsection}{\rmfamily\large} # Police et taille sous-sections
 ---
 
-\vspace{-1cm}
+\vspace{-2cm}
+
+## Abstract
+
+La santé mentale des étudiants constitue un enjeu majeur de santé publique, dans un contexte marqué par des exigences académiques accrues et des transitions importantes vers l’âge adulte favorisant la vulnérabilité psychologique et les comportements à risque. Bien que de nombreuses études aient documenté séparément la prévalence élevée des troubles anxieux et dépressifs ainsi que la consommation de substances psychoactives dans cette population, les liens entre ces dimensions restent encore insuffisamment explorés au sein de cohortes récentes en France. À partir des données de l’enquête Conditions de Vie des Étudiants (CdV) 2023, cette étude examine conjointement la détresse psychologique, la consommation de cannabis et d’alcool, et le recours aux soins en santé mentale chez un large échantillon d’étudiants. Les analyses mettent en évidence une fréquence importante de détresse psychologique et de consommations à risque, notamment en matière de binge drinking et d’usage de cannabis, ainsi qu’un recours aux soins encore limité malgré des besoins élevés. Ces résultats suggèrent l’existence d’interactions étroites entre santé mentale, comportements de consommation et accès aux soins, et soulignent la nécessité de développer des approches intégrées de prévention et de prise en charge adaptées aux spécificités de la population étudiante.
+
+## Introduction
 
 La population étudiante fait aujourd'hui l’objet d’une attention croissante en santé publique. Les études supérieures représentent une période de transition vers l’âge adulte, marquée par l’acquisition d’autonomie, de nouvelles exigences académiques et sociales, et des changements importants dans les habitudes de vie. Ces facteurs exposent les étudiants à divers défis, notamment la pression scolaire et les difficultés financières, ce qui les rend particulièrement vulnérables à la dépression [@Zhang2025]. 
 
@@ -41,8 +48,6 @@ Concernant la consommation d'alcool, @Balaye2022, indiquent qu’au cours des 12
 Alors même qu'ils rencontrent de nombreuses difficultés psychologiques, les étudiants ont encore peu recours aux soins [@Veron2022]. Une meilleure connaissance des troubles favorise la demande d’aide, mais révèle également l'existence de barrières structurelles limitant l’accès aux services de santé mentale. 
 
 Malgré une littérature abondante sur la santé mentale et sur l’usage des substances chez les étudiants, rares sont les études qui analysent conjointement ces dimensions au sein d'une même cohorte étudiante récente. C’est dans ce cadre que l’Observatoire de la Vie Étudiante a mené une enquête permettant de recueillir des données sur la consommation de cannabis et d’alcool, ainsi que sur les symptômes anxieux et dépressifs, la détresse psychologique et le recours aux soins chez les étudiants. Cette étude vise ainsi à décrire les consommations de cannabis et d'alcool, à identifier la proportion d'étudiants présentant un usage à risque, et à explorer de potentielles associations entre consommation, recours aux soins et santé mentale.
-
-\newpage
 
 ## Méthodologie
 
@@ -84,8 +89,10 @@ Les variables sociodémographiques prises en compte incluent notamment le sexe, 
 
 Les analyses ont été réalisées à l’aide du logiciel R. Les données ont été nettoyées et préparées avant analyse, incluant la gestion des valeurs manquantes et l’application des pondérations. Les analyses descriptives portent principalement sur l’estimation des proportions d’étudiants présentant une détresse psychologique, une consommation de substances et un recours aux soins, ainsi que sur la description de ces indicateurs selon certaines caractéristiques sociodémographiques. Les résultats sont présentés sous forme de tableaux de fréquences et de pourcentages pondérés.
 
+## Résultats
+
 \newpage
 
-\begin{center}\textbf{\underline{Références}}\end{center}
+\begin{center}\textbf{\underline{Références}}\vspace{-1cm}\end{center}
 
-## Résultats
+## 
