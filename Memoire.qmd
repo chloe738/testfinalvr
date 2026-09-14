@@ -57,7 +57,7 @@ Cette étude repose sur l’exploitation secondaire des données issues de l’e
 
 ### Population étudiée
 
-La population étudiée est constituée d’étudiants inscrits dans l’enseignement supérieur en France au cours de l’année universitaire 2022-2023. L’échantillon initial de l’enquête CdV 2023 comprend plusieurs milliers d’étudiants recrutés selon un plan d’échantillonnage national. Après prise en compte des données exploitables et de la disponibilité des coefficients de pondération, l’échantillon analytique comprend environ 5 670 étudiants. Les participants pour lesquels les informations nécessaires aux analyses, notamment les données de pondération, étaient manquantes ont été exclus.
+La population étudiée est constituée d’étudiants inscrits dans l’enseignement supérieur en France au cours de l’année universitaire 2022-2023. L’échantillon initial de l’enquête CdV 2023 comprend plusieurs milliers d’étudiants recrutés selon un plan d’échantillonnage national. Après prise en compte des données exploitables et de la disponibilité des coefficients de pondération, l’échantillon comprend environ 5 670 étudiants. Les participants pour lesquels les informations nécessaires aux analyses, notamment les données de pondération, étaient manquantes ont été exclus.
 
 ### Pondération des données
 
@@ -90,6 +90,27 @@ Les variables sociodémographiques prises en compte incluent notamment le sexe, 
 Les analyses ont été réalisées à l’aide du logiciel R. Les données ont été nettoyées et préparées avant analyse, incluant la gestion des valeurs manquantes et l’application des pondérations. Les analyses descriptives portent principalement sur l’estimation des proportions d’étudiants présentant une détresse psychologique, une consommation de substances et un recours aux soins, ainsi que sur la description de ces indicateurs selon certaines caractéristiques sociodémographiques. Les résultats sont présentés sous forme de tableaux de fréquences et de pourcentages pondérés.
 
 ## Résultats
+
+#### Prévalence de la détresse psychologique
+
+L’analyse porte sur un échantillon de 5 670 étudiants, après exclusion des participants pour lesquels les données de pondération n’étaient pas disponibles. Les analyses ont été réalisées en tenant compte des coefficients de pondération.
+
+La détresse psychologique a été évaluée à partir du Mental Health Inventory-5 (MHI-5), selon deux seuils. Le premier, MHI5-45, permet d’identifier une détresse psychologique plus large, tandis que le seuil MHI5-clinique correspond à une forme plus intense de détresse.
+
+Dans l’ensemble de l’échantillon, 31 % des étudiants présentent une détresse psychologique selon le seuil MHI5-45, contre 69 % ne présentant pas de détresse selon ce critère. La proportion d’étudiants présentant une détresse psychologique intense selon le seuil MHI5-clinique est de 5,9 %, tandis que 94 % ne répondent pas à ce critère.
+
+La prévalence de la détresse psychologique varie selon le sexe. Selon le seuil MHI5-45, elle concerne 36 % des femmes contre 24 % des hommes. Chez les personnes ayant indiqué « Nsp/Refus », la proportion est de 53 %. Pour la détresse psychologique intense, 6,5 % des femmes et 5,0 % des hommes répondent aux critères du seuil clinique, contre 8,8 % parmi les personnes ayant indiqué « Nsp/Refus ».
+
+Ainsi, quel que soit le seuil considéré, la proportion d’étudiants présentant des signes de détresse psychologique apparaît plus importante chez les femmes que chez les hommes. Le fichier d’analyse confirme que le MHI5 est étudié à la fois selon le seuil MHI5-45 et selon le seuil clinique, avec une stratification par sexe.
+
+**Tableau 1. Prévalence de la détresse psychologique selon le sexe**
+
+|                         | Total | Hommes | Femmes | NSP/Refus |
+|-------------------------|-------|--------|--------|-----------|
+| **MHI5-45 : Oui**       | 31 %  | 24 %   | 36 %   | 53 %      |
+| **MHI5-45 : Non**       | 69 %  | 76 %   | 64 %   | 47 %      |
+| **MHI5-clinique : Oui** | 5,9 % | 5,0 %  | 6,5 %  | 8,8 %     |
+| **MHI5-clinique : Non** | 94 %  | 95 %   | 93 %   | 91 %      |
 
 \newpage
 
